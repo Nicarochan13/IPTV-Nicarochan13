@@ -4477,6 +4477,8 @@ https://video1.azulstream.com:8081/nicasports/tracks-v1a1/mono.m3u8
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="DEPORTES ⚽️",TyC Sports (Opción 2)
 http://138.121.113.175:8000/play/a05i/index.m3u8
+#EXTINF:-1 tvg-id="Fox.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/1920px-FOX_wordmark.svg.png" group-title="DEPORTES ⚽️",Fox (México)
+https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Caz%C3%A9TV_logo.svg/1280px-Caz%C3%A9TV_logo.svg.png" group-title="DEPORTES ⚽️",CazeTV 
 https://clearkey.n4ri.xyz/stream/prime/caze1/master.m3u8?u=fms_public&p=7e626769e6319594d913e9430ed6b3b447d6e1a3adbb6d5cbb9fab2f8e01b8f6
 #EXTINF:-1 tvg-id="CBSSportsNetworkUSA.us@SD" tvg-logo="https://i.imgur.com/A8CnA8g.png" group-title="DEPORTES ⚽️",CBS Sports Network USA
