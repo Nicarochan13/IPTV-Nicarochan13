@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 radio="true" tvg-logo="https://alba-ni-nicaradios.cdn.mediatiquepress.com/wp-content/uploads/2021/10/RT-2-300x300-1-300x300.webp" group-title="RADIO_NICARAGUA🇳🇮 📻", Radio Tropicalida 89.9 FM
-https://d2zcryepncmk62.cloudfront.net/ts:abr.m3u8
+https://ddycmnicl95kp.cloudfront.net/live/cx8abwnhjfx0/master.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://alba-ni-nicaradios.cdn.mediatiquepress.com/wp-content/uploads/2021/10/La-Marka-2-300x300-1-300x300.webp" group-title="RADIO_NICARAGUA🇳🇮 📻", Radio La Marka 90.9 FM
 https://dp5si1zp9evp2.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://alba-ni-nicaradios.cdn.mediatiquepress.com/wp-content/uploads/2021/10/La-Buenisima-1-300x300-1-300x300.webp" group-title="RADIO_NICARAGUA🇳🇮 📻", Radio La Buenisima 93.1 FM
@@ -24,7 +24,7 @@ https://d2wabrdjr73wsh.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://alba-ni-nicaradios.cdn.mediatiquepress.com/wp-content/uploads/2021/10/boton-nr-lite-1-300x300-1-300x300.webp" group-title="RADIO_NICARAGUA🇳🇮 📻", Radio Lite 107.1 FM
 https://d3v44ljxxod8xs.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/amgybJM7u7.png" group-title="RADIO_NICARAGUA🇳🇮 📻", La Nueva Radio Ya
-https://stream.zeno.fm/6nwu9a6uwz4tv?triton-uid=cookie%3A3aaefb75-c9e4-4bd1-98aa-c59a4ea7cf20
+https://nuevaya.com.ni/radio.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/JVf3FrARwB.jpg" group-title="RADIO_NICARAGUA🇳🇮 📻", Radio Corporación
 https://stream-145.zeno.fm/gwkd66k0a7duv?zs=WmeZb7goR9SwOKO3Y3_g_Q
 #EXTINF:-1 radio="true" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/KArdnuqZLu.png" group-title="RADIO_NICARAGUA🇳🇮 📻", Radio La Tuani
