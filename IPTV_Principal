@@ -35,12 +35,8 @@ http://cootv.cootel.com.ni:8095/Canal23_CooTel/playlist.m3u8
 https://cdn.vivamediosni.com/nicarao_720p/index.m3u8
 #EXTINF:-1 tvg-id="NicaraoTV.ni" tvg-name="NI" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/Cincuentayuno.png" group-title="NICARAGUA 🇳🇮", Nicarao TV Canal 51 (Opción 2)
 http://181.119.177.253:8000/play/a01g/index.m3u8
-#EXTINF:-1 tvg-id="MTVChontales.ni" tvg-logo="https://i.imgur.com/zgUPYdv.png" group-title="NICARAGUA 🇳🇮",MTV Chontales
-https://altair.hostingnica.net/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="PixelChannel.ni" tvg-logo="https://gia.tv/streams/logo/212021.jpg?1788401363" group-title="NICARAGUA 🇳🇮",Pixel Channel
 https://183.giatvcdn.com/giatv/giatv-pixelchanneltv/pixelchanneltv/playlist.m3u8
-#EXTINF:-1 tvg-id="CVisionTV.ar" tvg-logo="https://i.imgur.com/QyAHZkH.png" group-title="NICARAGUA 🇳🇮",CVisión TV 
-https://stream.cvision.live/cvision_stream.m3u8
 #EXTINF:-1 tvg-id="Telenorte.ni" tvg-logo="https://i.imgur.com/rvxjAO6.png" group-title="NICARAGUA 🇳🇮",Telenorte
 http://astrasvip.com:1935/Telenorte/Telenorte/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCentroCanalRegional.ni" tvg-logo="https://i.imgur.com/w5RYpcZ.png" group-title="NICARAGUA 🇳🇮",TV Centro Canal Regional
