@@ -22,7 +22,7 @@ http://138.117.4.70:8075/Canal11_CooTel/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal12.ni" tvg-country="NI" tvg-language="Spanish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6d/Nicavision1993-3.png" group-title="NICARAGUA 🇳🇮",Nicavisión Canal 12 
 http://190.123.76.22:8002/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="Canal13.ni" tvg-country="NI" tvg-language="Spanish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/52/Canal_13_viva_nicaragua_2017.svg" group-title="NICARAGUA 🇳🇮", Viva Nicaragua Canal 13 
-https://cdn.vivamediosni.com/viva_720p/index.m3u8
+https://cdn.vivamediosni.com/master_viva.m3u8
 #EXTINF:-1 tvg-id="Canal13.ni" tvg-country="NI" tvg-language="Spanish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/52/Canal_13_viva_nicaragua_2017.svg" group-title="NICARAGUA 🇳🇮", Viva Nicaragua Canal 13 (Opción 2)
 http://181.119.177.253:8000/play/a067/index.m3u8
 #EXTINF:-1 tvg-id="VosTV.ni" tvg-logo="https://i.imgur.com/rJ3xUec.png" group-title="NICARAGUA 🇳🇮",Vos TV Canal 14
@@ -32,7 +32,7 @@ http://138.117.4.70:8075/Canal15_CooTel/playlist.m3u8
 #EXTINF:-1 tvg-id="CDNN23.ni" tvg-country="NI" tvg-language="Spanish" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Canal_23_cdnn_2019.svg" group-title="NICARAGUA 🇳🇮",CDNN 23
 http://cootv.cootel.com.ni:8095/Canal23_CooTel/playlist.m3u8
 #EXTINF:-1 tvg-id="NicaraoTV.ni" tvg-name="NI" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/Cincuentayuno.png" group-title="NICARAGUA 🇳🇮", Nicarao TV Canal 51
-https://cdn.vivamediosni.com/nicarao_720p/index.m3u8
+https://cdn.vivamediosni.com/master_nicarao.m3u8
 #EXTINF:-1 tvg-id="NicaraoTV.ni" tvg-name="NI" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5a/Cincuentayuno.png" group-title="NICARAGUA 🇳🇮", Nicarao TV Canal 51 (Opción 2)
 http://181.119.177.253:8000/play/a01g/index.m3u8
 #EXTINF:-1 tvg-id="PixelChannel.ni" tvg-logo="https://gia.tv/streams/logo/212021.jpg?1788401363" group-title="NICARAGUA 🇳🇮",Pixel Channel
@@ -2989,7 +2989,7 @@ http://103.255.250.188:5002/hdgd07.m3u8?token=guoziyun&gid=hdgd07&channel=zhongy
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
 
 #EXTINF:-1 tvg-id="Telestereo.ni" tvg-.logo="https://upload.wikimedia.org/wikipedia/commons/7/70/TeleStereo_Logo.jpg" group-title="MUSICALES 🎼",Telestereo
-https://cdn.vivamediosni.com/telestereo_720p/index.m3u8
+https://cdn.vivamediosni.com/master_telestereo.m3u8
 #EXTINF:-1 tvg-id="MegaBox.ni" tvg-.logo="https://i.imgur.com/JqaW7Ei.png" group-title="MUSICALES 🎼",MegaBox
 https://hdbox.chunklistv.com/live?stream=megabox
 #EXTINF:-1 tvg-id="VH1East.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/512px-VH1_logonew.svg.png" group-title="MUSICALES 🎼",VH1
@@ -4439,7 +4439,7 @@ https://jmp2.uk/rok-0b88dcd80f6a5e838c83a67e7cfa4b3a.m3u8
 https://jmp2.uk/rok-7b9a45d26315568a98a2b136972bde8d.m3u8
 
 #EXTINF:-1 tvg-id="CampeonesTV.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8c/Campeones_TV_Logo.png" group-title="DEPORTES ⚽️",Campeones TV
-https://cdn.vivamediosni.com/campeones_720p/index.m3u8
+https://cdn.vivamediosni.com/master_campeones.m3u8
 #EXTINF:-1 tvg-id="Nicasports.ni" tvg-logo="https://i.imgur.com/jrBTh84.png" group-title="DEPORTES ⚽️",NicaSports
 https://video1.azulstream.com:8081/nicasports/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="DEPORTES ⚽️",TyC Sports (Geoblock)
