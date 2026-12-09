@@ -2248,7 +2248,7 @@ https://limited39.todostreaming.es/live/salome-livestream.m3u8
 #EXTINF:-1 tvg-id="La1.es" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="ESPAÑA 🇪🇸",La 1 
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 #EXTINF:-1 tvg-id="La1.es" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="ESPAÑA 🇪🇸",La 1 (Opción 2)
-http://a30c858f.ottolok.net/iptv/ULNG8ZG7M8KEV6/31826/index.m3u8
+https://dghxc56urunop.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-zabn6k211oedh/La1ES.m3u8
 #EXTINF:-1 tvg-id="La1Canarias.es" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="ESPAÑA 🇪🇸",La 1 Canarias 
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
 #EXTINF:-1 tvg-id="La1Catalunya.es" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="ESPAÑA 🇪🇸",La 1 Catalunya 
@@ -2256,7 +2256,7 @@ https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8
 #EXTINF:-1 tvg-id="La2.es" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="ESPAÑA 🇪🇸",La 2 
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La2.es" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="ESPAÑA 🇪🇸",La 2 (Opción 2)
-http://a30c858f.ottolok.net/iptv/ULNG8ZG7M8KEV6/31829/index.m3u8
+https://d1yebix5w29z3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-haqfba85d1gvv/La2ES.m3u8
 #EXTINF:-1 tvg-id="La2Canarias.es" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="ESPAÑA 🇪🇸",La 2 Canarias 
 https://rtvelivestream.rtve.es/rtvesec/can/la2_can_main.m3u8
 #EXTINF:-1 tvg-id="La2Catalunya.es" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="ESPAÑA 🇪🇸",La 2 Catalunya 
@@ -3008,6 +3008,8 @@ http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 https://rtmp.info/iqtv/envivo/playlist.m3u8
 #EXTINF:-1 tvg-id="TaltalTV.cl" tvg-logo="https://taltaltv.net/images/270/25148061/NUEVOLOGO2026-ZWc2xs-_pfcPFmlof05-1A.png" group-title="MUSICALES 🎼",Taltal TV CityPop
 https://183.giatvcdn.com/giatvplayout7/giatv-210394/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikitide.net/indietvwiki/thumb/4/49/Dellatvinternational.png/600px-Dellatvinternational.png" group-title="MUSICALES 🎼",Della TV
+https://183.giatvcdn.com/giatvplayout7/giatv-211474/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="1604" tvg-name="ZTV Music" tvg-logo="https://cdn.m3u.cl/logo/1604_ZTV_Anime.png", group-title="MUSICALES 🎼", ZTV Music
 https://mitv.zplay.cl/ZMusic/video.m3u8?token=TJ_FHjXfH6yrr2
 #EXTINF:-1 tvg-id="SicardiTV.ar" tvg-logo="https://sicarditv.com.ar/static/custom/logo-movil.png?t=2026-05-14+03%3A00%3A13.877577" group-title="MUSICALES 🎼",Sicardi TV
@@ -3697,25 +3699,35 @@ http://200.59.191.177:8000/play/a00w/index.m3u8?hls
 #EXTINF:-1 tvg-id="SenpaiTV.cl" tvg-logo="https://senpaitv.com/wp-content/themes/tsunayoshi/assets/img/logosenpai2.png" group-title="ANIMACIÓN E INFANTILES 🎁",Senpai TV
 http://15.204.142.109:22880/Metrowan-SenpaiTV/video.m3u8
 #EXTINF:-1 tvg-logo="https://i.paste.pics/d70bd8de125ec9cee654a09743c6d533.png" group-title="ANIMACIÓN E INFANTILES 🎁", Magic Kids
-https://lbgo.bozztv.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
+https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 #EXTINF:-1 tvg-id="TaltalTV.cl" tvg-logo="https://taltaltv.net/images/270/25148061/NUEVOLOGO2026-ZWc2xs-_pfcPFmlof05-1A.png" group-title="ANIMACIÓN E INFANTILES 🎁",Taltal TV Animación
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
 #EXTINF:-1 tvg-id="TaltalTV.cl" tvg-logo="https://taltaltv.net/images/270/25148061/NUEVOLOGO2026-ZWc2xs-_pfcPFmlof05-1A.png" group-title="ANIMACIÓN E INFANTILES 🎁",Taltal TV Animación 2
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVToons.co@SD" tvg-logo="https://i.imgur.com/2fiiNCz.png" group-title="ANIMACIÓN E INFANTILES 🎁",Memorias TV Toons 
 http://190.60.39.220:8000/play/a026/index.m3u8
-#EXTINF:-1 tvg-id="DelmiTV.hn" tvg-logo="https://i.ibb.co/M5sbNPdy/Delmi-TV.png" group-title="ANIMACIÓN E INFANTILES 🎁",Delmi TV
+#EXTINF:-1 tvg-id="DelmiTV.hn" tvg-logo="https://i.ibb.co/rGcqpm4Z/Delmi.png" group-title="ANIMACIÓN E INFANTILES 🎁",Delmi HD
+https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
+#EXTINF:-1 tvg-id="DelmiTV.hn" tvg-logo="https://i.ibb.co/Jwj0w8hH/Delmi-TV.png" group-title="ANIMACIÓN E INFANTILES 🎁",Delmi TV
 https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
+#EXTINF:-1 tvg-id="DelmiGalicia.hn" tvg-logo="https://i.ibb.co/FL5hwK9w/Delmi-Galicia.png" group-title="ANIMACIÓN E INFANTILES 🎁",Delmi Galicia
+https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/QdsDrDZH/Animestation-(Shein-Media-2005).png" group-title="ANIMACIÓN E INFANTILES 🎁",Anime Station
-https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/playlist.m3u8
+https://183.giatvcdn.com/akamaissh101/ssh101/livestreamingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="ANIMACIÓN E INFANTILES 🎁",Animash
 http://181.78.121.15:8000/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="ANIMACIÓN E INFANTILES 🎁",Grupo Medios Mendoza Anime
-https://183.giatvcdn.com/giatvplayout7/giatv-211565/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="ANIMACIÓN E INFANTILES 🎁",Comic Pop!
-http://38.7.195.44:8000/play/a0bs
+https://183.giatvcdn.com/giatvplayout7/giatv-211565/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/chkybmzX/Janimotion.png" group-title="ANIMACIÓN E INFANTILES 🎁",Janimotion
+https://janimotion.com/hls/janimotion/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/kVwjftxz/logojetix.png" group-title="ANIMACIÓN E INFANTILES 🎁",My Jetix Retro
+https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/gLsvbNM5/Fox-Kids.png" group-title="ANIMACIÓN E INFANTILES 🎁",Fox Kids Latino
+https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/SuperToons.jpg" group-title="ANIMACIÓN E INFANTILES 🎁",Super Toons
+https://d1swszxzumm47b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-og0iw9ikdkebc/feed/samsung/streams/SUPERTOONS_ES/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/8z827yd/Logo-Retrotoons.jpg" group-title="ANIMACIÓN E INFANTILES 🎁",Retrotoons
-https://lbgo.bozztv.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/retrotoons/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/MMcb5Fg/Logo-CN-CITY.png" group-title="ANIMACIÓN E INFANTILES 🎁",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZVKdyNQ/logo-Anime-TV.png" group-title="ANIMACIÓN E INFANTILES 🎁",Anime TV (Brasil)
@@ -3725,7 +3737,7 @@ https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/fVdNPG7q/Logo-Anime-XTV.png" group-title="ANIMACIÓN E INFANTILES 🎁",AnimeXTV
 http://animezonetv.net:81/live_hls/animetest/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/zWkbw8qX/Logo-Canal-Buzz.png" group-title="ANIMACIÓN E INFANTILES 🎁",Canal Buzz
-https://lbgo.bozztv.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/D0bqcJx/HG-q-YIva-EAAZs-OQ.jpg" group-title="ANIMACIÓN E INFANTILES 🎁",3Cat Anime (Geoblock)
 https://directes-tv-es.3catdirectes.cat/live-content/tem2-hls/master.m3u8
 #EXTINF:-1 tvg-id="Super.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Super%21_logo_2021.svg/512px-Super%21_logo_2021.svg.png" group-title="ANIMACIÓN E INFANTILES 🎁",Super!
@@ -3743,7 +3755,7 @@ http://103.255.250.188:5002/bs24.m3u8?token=guoziyun&gid=bs24&channel=zhongying
 #EXTINF:-1 tvg-id="CartoonNetworkJapan.jp" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/512px-Cartoon_Network_2010_logo.svg.png" group-title="ANIMACIÓN E INFANTILES 🎁",Cartoon Network (Japón)
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="ANIMACIÓN E INFANTILES 🎁",Clásicos Animados
-https://live20.bozztv.com/giatvplayout7/giatv-209599/index.m3u8
+https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.iview.abc.net.au/thumbs/i/X0_6699eca68cc9e_2000.png" group-title="ANIMACIÓN E INFANTILES 🎁",ABC Family
 https://c.mjh.nz/abc-tv-plus.m3u8
 #EXTINF:-1 tvg-id="MBC3USA.us@SD" tvg-logo="https://i.imgur.com/PVt8OPN.png" group-title="ANIMACIÓN E INFANTILES 🎁",MBC 3 USA 
@@ -3770,6 +3782,8 @@ https://stream.ichibantv.com:3764/hybrid/play.m3u8
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlayTV.br@SD" tvg-logo="https://i.imgur.com/Ikrj3lk.png" group-title="ANIMACIÓN E INFANTILES 🎁",Play TV
 https://isaocorp.cloudecast.com/playtv/index.m3u8
+#EXTINF:-1 tvg-id="WordingTV.br@SD" tvg-logo="https://i.ibb.co/DkHFvM1/logo-Wording.png" group-title="ANIMACIÓN E INFANTILES 🎁",Wording TV
+https://tv02.zas.media:1936/wordingtv/wordingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="CampSpoopy.us@SD" tvg-logo="https://i.imgur.com/8PUbPVU.png" group-title="ANIMACIÓN E INFANTILES 🎁",Camp Spoopy 
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=269
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="ANIMACIÓN E INFANTILES 🎁",Cartoon Classics
@@ -3778,10 +3792,12 @@ https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
 https://stream.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://arc.cms.elektamedia.com/media/uploads/channel/96f47b4f-6559-4b01-b3cb-4e5ea5d3ae36/channel-icon/2026/03/23/1774305986670-qtfeqq-primired.png" group-title="ANIMACIÓN E INFANTILES 🎁", Primired 
 https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="ANIMACIÓN E INFANTILES 🎁", Canal LMS 
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/27QWJ0V/logo-Canal-LMS.png" group-title="ANIMACIÓN E INFANTILES 🎁", Canal LMS 
 https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="ANIMACIÓN E INFANTILES 🎁",Epic Toon
 https://cdn.mic.net.pe/RETROX_CARTOON/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/35jpRw1G/Logo-Iunior-TV.png" group-title="ANIMACIÓN E INFANTILES 🎁",Iunior TV
+https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us" tvg-logo="https://i.imgur.com/JMnxswq.png" group-title="ANIMACIÓN E INFANTILES 🎁",Toon Goggles 
 https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="ANIMACIÓN E INFANTILES 🎁",Zoo Moo (Australia) 
@@ -3948,7 +3964,7 @@ https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/pl
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/Tl6aW2u.png" group-title="ANIMACIÓN E INFANTILES 🎁", Yu-Gi-Oh! 
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
 #EXTINF:-1 tvg-id="ZyoonTV.uy" tvg-logo="ttps://cdn.m3u.cl/logo/1691_ZyoonTV.png" group-title="ANIMACIÓN E INFANTILES 🎁",Zyoon TV
-https://live20.bozztv.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8?PlaylistM3UCL
+https://183.giatvcdn.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
 #EXTINF:-1 tvg-id="Gloob.br@SD" tvg-logo="https://i.imgur.com/N1BUULh.png" group-title="ANIMACIÓN E INFANTILES 🎁",Gloob 
 http://143.14.178.40:7777/Gloob_HD/index.m3u8
 #EXTINF:-1 tvg-id="Gloobinho.br@SD" tvg-logo="https://i.imgur.com/UWkHErt.png" group-title="ANIMACIÓN E INFANTILES 🎁",Gloobinho 
